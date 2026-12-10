@@ -11,6 +11,11 @@ class Sloptoot < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/jiqiren/homebrew-tap/releases/download/sloptoot-1.4.7"
+    sha256 cellar: :any, arm64_tahoe: "2928897474836256261ce18a1da4cbfd21a18761046a57609359accea61e9a1b"
+  end
+
   depends_on "meson" => :build
   depends_on "ninja" => :build
   depends_on "pkgconf" => :build
