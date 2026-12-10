@@ -1,19 +1,14 @@
 class Sloptoot < Formula
   desc "Minimal C23 CLI Mastodon client"
   homepage "https://github.com/jiqiren/sloptoot"
-  url "https://github.com/jiqiren/sloptoot/archive/refs/tags/v1.4.6.tar.gz"
-  sha256 "b83d6233cf40309b11997be97f38e3fe0901211fd48248004d08c62cd9c2a54a"
+  url "https://github.com/jiqiren/sloptoot/archive/refs/tags/v1.4.7.tar.gz"
+  sha256 "96e30115b334c6ad43628c1d5434df2b92c0aee7a19029e3b17a891d47a3e5ec"
   license "BSD-3-Clause"
   head "https://github.com/jiqiren/sloptoot.git", branch: "main"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/jiqiren/homebrew-tap/releases/download/sloptoot-1.4.6"
-    sha256 cellar: :any, arm64_tahoe: "d689efbc61aab79c02b6934273d15637d1d56d162d482a0ca5de254e2dd3f058"
   end
 
   depends_on "meson" => :build
