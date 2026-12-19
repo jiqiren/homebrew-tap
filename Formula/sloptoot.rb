@@ -1,8 +1,8 @@
 class Sloptoot < Formula
   desc "Minimal C23 CLI Mastodon client"
   homepage "https://github.com/jiqiren/sloptoot"
-  url "https://github.com/jiqiren/sloptoot/archive/refs/tags/v1.4.7.tar.gz"
-  sha256 "96e30115b334c6ad43628c1d5434df2b92c0aee7a19029e3b17a891d47a3e5ec"
+  url "https://github.com/jiqiren/sloptoot/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "89b0f75d30525cd8e63c36e0d7c59c74ebc8a2472d50eb555bf7e23609c0c446"
   license "BSD-3-Clause"
   head "https://github.com/jiqiren/sloptoot.git", branch: "main"
 
