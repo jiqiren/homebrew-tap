@@ -37,8 +37,8 @@ When a new tag is cut upstream and you need to ship it here (e.g. to fix a brew-
 
 ## Formula conventions (sloptoot)
 
-- Meson + ninja build with `pkgconf`, `--wrap-mode=nofallback`.
-- Depends on `cjson`, `curl`, `jpeg-turbo`, `libnsgif`, `libpng`, `sqlite` and `webp`; on Linux also `llvm` (build, for Clang) and `openssl@3`.
+- Zig build with `std_zig_args`.
+- Depends on `pkgconf` and `zig` (build) and `sqlite` (runtime).
 - Test block asserts `sloptoot version` output contains the formula `version`.
 - License `BSD-3-Clause`.
 
