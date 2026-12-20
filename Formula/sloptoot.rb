@@ -12,8 +12,8 @@ class Sloptoot < Formula
   end
 
   bottle do
-    root_url "https://github.com/jiqiren/homebrew-tap/releases/download/sloptoot-1.4.7"
-    sha256 cellar: :any, arm64_tahoe: "2928897474836256261ce18a1da4cbfd21a18761046a57609359accea61e9a1b"
+    root_url "https://github.com/jiqiren/homebrew-tap/releases/download/sloptoot-1.5.0"
+    sha256 cellar: :any, arm64_tahoe: "afc6b1a5f0d1e79cace13f9d4df67803743187246d4c4ad176356c14f9fb69ac"
   end
 
   depends_on "meson" => :build
