@@ -11,6 +11,13 @@ class Sloptoot < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/jiqiren/homebrew-tap/releases/download/sloptoot-2.0.0"
+    sha256 cellar: :any, arm64_tahoe:  "67ffe45446e9efa80c27abe569ae38af23919eed63dc5ee28ac3a5c4b1d3f277"
+    sha256 cellar: :any, arm64_linux:  "38ee3fa72476e7c2a2149c7e0b5f3c9a275a1fde0ad5056d466efc80440a53db"
+    sha256 cellar: :any, x86_64_linux: "bf3a9744c738bbc59152ca9ece972c5ddbd5ae2866d689f5502c9b42341cda05"
+  end
+
   depends_on "pkgconf" => :build
   depends_on "zig" => :build
   depends_on "sqlite"
